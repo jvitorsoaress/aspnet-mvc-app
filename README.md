@@ -7,7 +7,7 @@ A simple CRUD application built with **ASP.NET Core MVC (.NET 8)**, demonstratin
 - Create, read, update, and delete operations
 - Server-side rendering with Razor Views
 - Form handling and model validation
-- Entity Framework Core for data persistence
+- Entity Framework Core with SQLite for data persistence
 - Bootstrap for the user interface
 
 ## Tech Stack
@@ -16,7 +16,7 @@ A simple CRUD application built with **ASP.NET Core MVC (.NET 8)**, demonstratin
 - ASP.NET Core MVC
 - Razor Views
 - Entity Framework Core
-- SQL Server
+- SQLite
 - Bootstrap
 
 ## Getting Started
